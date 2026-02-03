@@ -1,3 +1,23 @@
+# Reproducing A Fourier Explanation of AI-Music Artifacts (ISMIR 2025)
+
+### This repository is a fork of the official implementation accompanying the ISMIR 2025 paper:
+
+A Fourier Explanation of AI-music Artifacts
+D. Afchar, G. Meseguer-Brocal, K. Akesbi, R. Hennequin
+
+The purpose of this fork is strictly to reproduce the experimental results reported in the paper, in particular:
+
+1. Open-source auto-encoding models evaluated on FMA (medium)
+
+2. Closed-source generators (Suno, Udio) evaluated on SONICS
+
+No methodological changes are introduced.
+All datasets, splits, preprocessing choices, frequency bands, and classifiers are aligned as closely as possible with the paper and the referenced Deezer repositories.
+
+This fork should be read as a reproduction notebook in code form, not as a new method or extension.
+
+---
+
 # AI-Music Detection
 
 Code of our ISMIR 2025 paper "A Fourier Explanation of AI-music Artifacts" - D. Afchar, G. Meseguer Brocal, K. Akesbi and R. Hennequin.
